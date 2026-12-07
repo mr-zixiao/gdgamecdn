@@ -1,0 +1,6 @@
+node_modules/
+.cache/
+logs/
+*.log
+data/**/*.tmp
+.DS_Store

@@ -1,0 +1,21 @@
+{
+  "name": "gdgame-crawler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weekly crawler for gdgame.org -> static JSON for a WeChat mini program",
+  "type": "module",
+  "engines": {
+    "node": ">=20.18.1"
+  },
+  "scripts": {
+    "crawl": "node src/crawl.js",
+    "crawl:full": "node src/crawl.js --full",
+    "crawl:push": "node src/crawl.js --push",
+    "crawl:full:push": "node src/crawl.js --full --push",
+    "crawl:small": "node src/crawl.js --pages=2",
+    "crawl:test": "node src/crawl.js --pages=1"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}
